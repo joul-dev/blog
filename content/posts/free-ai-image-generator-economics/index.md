@@ -3,7 +3,7 @@ title: "15,000 ad views, $0.77: the economics of a free AI image generator"
 date: 2026-12-18
 description: "A stranger's post sent 3,780 visitors to my free image generator in a day. The ads paid 77 cents. What actually paid off was something else."
 tags: ["siestart", "gen-image", "runqy", "indie-dev", "ads"]
-draft: true
+draft: false
 cover:
   image: "free-sample-stand.webp"
   alt: "A small white and orange robot handing out free picture cards to a queue of paper figures, next to an almost empty tip jar with one coin"
